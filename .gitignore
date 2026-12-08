@@ -1,0 +1,59 @@
+# Dependencies and generated artifacts
+node_modules/
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+.cache/
+.npm/
+.pnpm-store/
+.turbo/
+.nx/
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+
+# Logs and local runtime artifacts
+*.log
+logs/
+*.pid
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+.npmrc.local
+.aws/
+.ssh/
+credentials
+credentials.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Operating-system metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
