@@ -48,6 +48,8 @@ Application ports define versioned, authorized provider, catalog, model, retriev
 
 The modular monolith is the default. Selective extraction or a hybrid architecture requires a justified workload, operational or ownership boundary. Run the same catalog contract cases against the in-process port and a separately authorized service adapter. Verify equivalent business responses, tenant scoping, denial and failure handling, including timeouts and dependency outages.
 
+Reference applications provide concrete workloads for discovering and verifying shared backend capabilities. Keep application-domain entities, business permissions, policies and workflow coordination outside the reusable platform core. Extract justified shared contracts incrementally, preserve regression tests, and require actual cross-domain transfer evidence before claiming demonstrated reuse. See [ADR-0001 — Evidence-Driven Platform Extraction](adr/0001-evidence-driven-platform-extraction.md).
+
 ## Local profiles and environment promotion
 
 - **Core local (proposed).** Docker, PostgreSQL, and deterministic adapters for local development and tests.

@@ -2,11 +2,11 @@
 <p align="center"><strong>Build once. Adapt intelligently. Verify rigorously.</strong></p>
 <p align="center">Created by Carlos Arosemena</p>
 
-**Status · Documentation foundation** | **Application · Designed** | **License · Apache 2.0**
+**Status · Engineering prototype** | **Academy · Components verified locally** | **License · Apache 2.0**
 
 Engineering teams repeatedly build identity, authorization, model integration, knowledge retrieval, durable execution, recovery, observability, and infrastructure for new AI applications. This reusable AI backend engineering prototype is designed to reduce that duplicated work and make trustworthy application development more repeatable.
 
-The platform is intended for developers, engineering teams, and forward deployed engineers. **Productionizable** means designed for controlled evolution toward production. Implementation, deployment, and production validation are ahead.
+The platform is intended for developers, engineering teams, and forward deployed engineers. **Productionizable** means designed for controlled evolution toward production. Integrated implementation, deployment, and production validation are ahead.
 
 | Pillar | Intended value |
 | --- | --- |
@@ -54,12 +54,20 @@ flowchart TD
 
 | Area | Current evidence |
 | --- | --- |
-| Documentation | Eleven foundation files created. |
+| Initial publication | Twelve tracked files comprising eleven engineering foundation files and the Apache-2.0 [LICENSE](LICENSE). |
 | Inherited verification | Predecessor repositories passed 66 top-level tests and two P1 subtests. Unified Platform integration tests and CI are planned. |
 | Design scope | 32 historical capability groups, 42 planned acceptance criteria, and eleven candidate applications. |
-| Delivery | The Academy contracts are designed. The runnable platform, AWS deployment, benchmarks, and adoption evidence are ahead. |
+| Delivery | The Academy workflow is designed. The Day 3 checkpoint supplies locally verified component evidence. The runnable platform, AWS deployment, benchmarks, and adoption evidence are ahead. |
 
-The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The [development roadmap](docs/PROGRESS.md) begins with backend authority, durable enrollment, and recovery. It then covers reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements.
+The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The [development roadmap](docs/PROGRESS.md) next proposes authorized enriched recommendations, followed by verified simulated purchase, durable enrollment, and recovery. It then covers reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements.
+
+## Current implementation checkpoint
+
+The Day 3 checkpoint contains reusable tenant and permission authorization, Academy catalog-read enforcement exercised with synthetic repository adapters, and deterministic course suitability and ranking over validated candidate fixtures. The authorization compatibility wrapper preserves the original interface and regression behavior.
+
+The recommendation policy filters by currency, budget, weekly study availability, and exact declared prerequisites. It ranks suitable offers and projects catalog facts. The local implementation passed 22 automated tests and strict eight-file TypeScript verification. [ADR-0001 — Evidence-Driven Platform Extraction](docs/adr/0001-evidence-driven-platform-extraction.md) governs the application and platform boundaries.
+
+The evidence covers components under controlled local conditions. Real authentication, enriched authorized catalog integration, database isolation, AI integration, durable execution, clean-checkout reproducibility, CI, and production readiness remain outstanding.
 
 ## Explore the foundation
 

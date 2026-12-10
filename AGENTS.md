@@ -10,12 +10,15 @@
 
 Act within the current human-approved scope and stop when its verification and handoff are complete. Include application changes, dependency downloads or installations, and service startup in the proposed scope when needed. Require explicit authorization for destructive actions, spending, cloud access, infrastructure changes, staging, commits, pushes, remote creation, deployment, and publication.
 
+Time allocations are planning estimates and efficiency targets, not mandatory stop conditions. Strive to complete authorized work within the estimated duration. Continue reasonably within authorized scope when additional time is needed for correctness, security, verification or meaningful understanding. Never weaken tests, omit verification or truncate authorized work merely to meet a time estimate. Record actual elapsed time and meaningful deviations. Time overruns alone do not require renewed implementation authorization. Scope expansion, spending, installations, consequential actions and deployment retain their existing authorization requirements.
+
 ## Architecture and implementation
 
 - Compare the deterministic baseline, an improved deterministic option, and AI. The backend owns identity, tenant and permission decisions, eligibility, price, payment, approvals, and consequential actions.
 - Enforce tenant isolation and least privilege across storage, tool calls, retrieval, execution, and observability. Treat model outputs, retrieved content, and tool responses as untrusted. Validate permissions, schemas, structured outputs, and business invariants independently of the model. Verify that tools and external integrations satisfy the authorized contract before use.
 - Persist the obligation before acknowledging durable admission. Reconcile uncertain external effects using authoritative evidence before retrying. Use human review when the result stays inconclusive.
 - Preserve explicit module contracts, domain ownership, and dependency inversion. Apply SOLID, Clean Architecture, and Domain-Driven Design where they improve the design. Extract a service selectively with a justified operational boundary and contract and failure equivalence.
+- Before introducing or extracting reusable platform capabilities, read [ADR-0001 — Evidence-Driven Platform Extraction](docs/adr/0001-evidence-driven-platform-extraction.md). Establish responsibility boundaries early, develop concrete customer behavior, and extract justified shared contracts with regression evidence. Keep application-domain entities, business permission definitions, business policies and workflow-specific coordination outside the reusable platform core. Preserve deterministic backend authority. Require actual cross-domain transfer evidence before claiming demonstrated reuse.
 - Use Test-Driven Development (TDD), moving from RED to GREEN to REFACTOR. Retain the exact failing and passing commands, results, and limits. Record revision, environment, fixture, exit status, source of evidence, residual risks, and handoff.
 - Never expose secrets or confidential business information in documents, prompts, fixtures, traces, or logs.
 
