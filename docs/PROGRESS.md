@@ -1,6 +1,6 @@
 # Development roadmap
 
-The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f829bf44c34f2ba2178`. Day 3 added locally verified Academy and shared authorization components. The integrated Academy workflow, reproducible local provisioning, CI, and deployed infrastructure remain planned.
+The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f829bf44c34f2ba2178`. Day 3 added locally verified Academy and shared authorization components. Day 4 locally verified the Academy's authorized enriched recommendation operation with synthetic repositories. The integrated Academy workflow, reproducible local provisioning, CI, and deployed infrastructure remain planned.
 
 ## Evidence today
 
@@ -10,6 +10,9 @@ The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f8
 | Inherited baseline | Predecessor repositories passed 66 top-level tests and two P1 subtests covering focused concurrency, financial contracts, and recommendation behavior. Unified Platform integration and code reuse still need their own evidence. |
 | Architecture | The design uses a modular monolith, PostgreSQL for authoritative records, deterministic business authority, durable enrollment admission, and reconciliation of uncertain provider effects. |
 | Scope | 32 historical capability groups, twelve effective Addendum 3 amendments, and eleven candidate applications. All 42 acceptance criteria remain PLANNED. |
+| Day 4 recommendation operation | 62 local tests passed and strict twelve-file TypeScript verification passed. The Academy service validates requests and catalog data, enforces authorized retrieval, and ranks suitable offers using the existing policy. |
+
+The Day 2 engineering closeout was accepted separately from Confluence publication. Four primary nuggets were published and verified in Confluence. Nuggets 05–14 and the remaining sub-increments are outstanding.
 
 ## Delivery sequence
 
@@ -122,7 +125,7 @@ Partial evidence contributes to AC-01 for suitable recommendations, AC-02 for un
 
 Remaining security and integration work includes authenticating callers and constructing trusted actors, runtime validation of requests and candidates, authoritative tenant ownership and storage isolation, active-record verification, enriched catalog integration, collection and output bounds, HTTP enforcement and safe error mapping, model and tool authorization, and AI grounding and evaluations. Remaining business and operational work includes formal eligibility, verified simulated purchase, durable enrollment, provider reconciliation and recovery, observability, reproducible provisioning and CI, actual Retail transfer, and production verification. Independent human mastery remains unassessed. The evidence reflects guided learning, coding-agent execution, and automated checks.
 
-### Day 4 readiness
+### Day 4 readiness at the Day 3 closeout
 
 The next proposal is an Academy-owned authorized enriched recommendation operation. Day 4 is ready for discovery, design, and preparation of a bounded implementation proposal. Implementation requires separate authorization.
 
@@ -142,6 +145,248 @@ P3's 1,000-candidate bound and ten-recommendation cap are design references. Uni
 ### Timing record
 
 Historical reported execution intervals were 45 seconds for UE-002-B, 70 seconds for ADR-0001, 78 seconds for UE-002-C1/C2, and 57 seconds for UE-002-D, for a recorded subtotal of 250 seconds (4 minutes 10 seconds). The UE-002-D timer excluded initial reads. These partial intervals do not measure total Day 3 engineering or learning time or establish daily capacity. The flexible planning rule is recorded in [AGENTS.md](../AGENTS.md#start-and-authorization).
+
+## Day 4 — Authorized Enriched Recommendations
+
+Day 4 engineering and guided learning were accepted with evidence caveats. UE-003-A was verified locally at the Day 4 engineering checkpoint. Day 3 was published at `172c16e8963db25955947dbc93dd820e8452e39d`. Its consolidated Confluence archive was published and accepted with evidence caveats. The Day 4 GitHub release follows the controlled publication process. The Day 4 Confluence archive requires a verified GitHub publication checkpoint and separate authorization. The Day 2 publication caveat above continues to apply.
+
+### Day 4 nugget record
+
+| Nugget | Accepted guided learning checkpoint |
+| --- | --- |
+| 01 | Discovered how to connect shared authorization and the existing suitability policy using trustworthy enriched course facts. |
+| 02 | Designed the Academy-owned enriched repository contract and examined authoritative data ownership, tenant scope, the retrieval sentinel, and candidate bounds. |
+| 03 | Designed request validation with integer cents, exact fields, bounded skill arrays, and an explicit invalid-request result. |
+| 04 | Designed `AcademyRecommendationService` orchestration, constructor injection, normal and failure paths, and ownership. |
+| 05 | Designed grouped verification scenarios and meaningful RED and GREEN gates. Examined application-side complexity and the limits of local evidence. |
+| 06 | Accepted the four-file implementation blueprint with 24 validation tests, 16 service tests, 22 protected regressions, and security gates. |
+| 07 | Executed UE-003-A with two intended RED failures, 62 passing tests, strict twelve-file verification, and protected inventory checks. |
+| 08 | Reviewed the actual source, including descriptors, own keys, type narrowing, sets, defensive copies, asynchronous retrieval, failure behavior, capacity, and memory. |
+| 09 | Practiced Senior, Staff, and FDE defense, customer and executive explanations, architecture alternatives, incident reasoning, Retail transfer, and ethical influence. |
+| 10 | Accepted engineering completeness with evidence caveats, defined controlled publication gates, and established Day 5 discovery readiness. |
+
+### Accepted UE-003-A scope
+
+Daniel, the synthetic Academy learner, declared a budget of 30,000 USD cents, six study hours a week, and the skill `python`. The fixture supplies the trusted actor `daniel` in `academy-a` with `catalog:read`.
+
+| Synthetic offer | USD cents | Study hours per week | Required skill |
+| --- | ---: | ---: | --- |
+| `offer-a` · AI Backend Foundations | 30,000 | 6 | `python` |
+| `offer-b` · Python API Engineering | 18,000 | 4 | `python` |
+| `offer-c` · Database Engineering | 22,000 | 5 | `sql` |
+
+S01 observed `ALLOW` with `offer-a` followed by `offer-b`, including the catalog facts and the following policy reasons. The requirement for `sql` excluded `offer-c`. Formal eligibility, purchase approval, enrollment permission, and educational quality sit outside the available evidence.
+
+- Within declared budget
+- Within weekly study availability
+- Matches declared prerequisite skills
+
+The Academy extends its application with validation and orchestration and owns the enriched repository contract and `catalog:read` permission. It reuses shared `authorizeTenantAction` and the existing `recommendCourses` types and policy. The compatibility wrapper remains available, and the separate narrow catalog service supplies `CourseOffer` records with ID, tenant, and title. Enriched facts come from the new port. The policy filters on USD, budget, hours, and exact prerequisites and orders suitable offers by hours descending, price ascending, and offer ID ascending. [Shared authorization](../src/platform/identity/authorization.policy.ts), [compatibility wrapper](../src/identity/authorization.policy.ts), [recommendation policy](../src/applications/academy/recommendations/recommendation.policy.ts), [narrow catalog-read service](../src/applications/academy/catalog/catalog-read.service.ts), [ADR-0001](adr/0001-evidence-driven-platform-extraction.md)
+
+The accepted implementation was limited to four new files. The Day 3 baseline was `172c16e8963db25955947dbc93dd820e8452e39d` on `main`, with tree `c61c737ccb9a0a31e65ff25111a01c640a2b5f93`. At the UE-003-A handoff all 21 baseline file hashes matched and the four new paths were untracked.
+
+| Source or test path | Accepted SHA-256 |
+| --- | --- |
+| [src/applications/academy/recommendations/recommendation.validation.ts](../src/applications/academy/recommendations/recommendation.validation.ts) | `3a75bdc62fcdca05869e2b59d84bc70a33bf3d29a52d323a20b1a54e6f5715b7` |
+| [src/applications/academy/recommendations/recommendation.service.ts](../src/applications/academy/recommendations/recommendation.service.ts) | `426ef4a8dcdf0f0916f5ca4f1b4ee8d0457abe1b0519add51aef913876b2cd31` |
+| [tests/recommendation.validation.test.ts](../tests/recommendation.validation.test.ts) | `4a106f67ab7cd3850d7b68e985e89e76d2cccefca32fcfa395e38fdd4a81c2af` |
+| [tests/recommendation.service.test.ts](../tests/recommendation.service.test.ts) | `1eb8aeb2510c6ff2e7c95e22ea4a3ea8fc37656a4d6169c6dd1820d6aa91ec46` |
+
+### Application contracts and dependencies
+
+The validator exports `ValidationResult<T>`, `validateRecommendationRequest()`, and `validateRecommendationCandidates()`. `isPlainRecord()` checks for an ordinary or null prototype and uses `Reflect.ownKeys()` to count all own fields. `ownDataValue()` inspects property descriptors and rejects inherited fields and ordinary getters without invoking them. `isIntegerInRange()` and `isIdentifier()` narrow runtime types. `copySkills()` checks dense arrays and uses a `Set` to detect duplicates. `readCandidate()` checks authorized tenant equality and projects each accepted record explicitly. Projection and skill copies preserve the input objects and arrays.
+
+| Input | Implemented contract |
+| --- | --- |
+| Learner request | Exactly three own data fields, `budgetCents`, `weeklyHours`, and `knownSkills`. Budget is a safe integer from 0 to 100,000,000 cents. Weekly hours are an integer from 1 to 168. |
+| Skill arrays | Dense, with at most 32 unique identifiers. Each has 1–64 characters and uses lowercase ASCII alphanumeric segments separated by single hyphens. Values are checked as submitted. |
+| Candidate collection | Dense array of plain records. Each has seven own data fields, `offerId`, `tenantId`, `title`, `priceCents`, `currency`, `weeklyStudyHours`, and `requiredSkills`. Offer IDs are unique. Any invalid record rejects the collection. |
+| Candidate fields | Offer and tenant IDs are nonempty, at most 128 characters, and free of surrounding whitespace. The tenant must match exactly. Title is nonblank and at most 256 characters. Price is a safe integer from 0 to 100,000,000 cents. Currency has three uppercase ASCII letters. Study hours are an integer from 1 to 168. Prerequisites follow the same skill rules. EUR passes schema validation and is excluded by the USD policy. |
+
+`AcademyRecommendationService` implements `AcademyRecommendationOperation` and returns `RecommendationServiceResult`. Its constructor receives a `RecommendationRepository`, whose `findActiveCandidatesByTenant()` returns `Promise<unknown>` at the validation boundary. The exports set `CANDIDATE_RETRIEVAL_LIMIT` to 1,001, `MAX_CANDIDATES` to 1,000, and `MAX_RECOMMENDATIONS` to ten.
+
+```text
+AcademyRecommendationService
+  ├── validateRecommendationRequest()
+  ├── shared authorizeTenantAction()
+  ├── RecommendationRepository port
+  │     └── synthetic repository in tests
+  ├── validateRecommendationCandidates()
+  └── existing recommendCourses()
+
+Planned HTTP boundary and trusted authentication
+  → locally verified AcademyRecommendationService
+    → planned authoritative PostgreSQL adapter
+```
+
+The operation validates the request, calls `authorizeTenantAction(actor, requestedTenantId, "catalog:read")`, then captures the authorized tenant before awaiting one retrieval. The retrieval-only catch maps throws and rejections to a sanitized failure. The service checks array shape and overflow before validating candidates, invokes `recommendCourses()`, and slices the ranked result.
+
+| Condition | Decision |
+| --- | --- |
+| Invalid request | `INVALID_REQUEST` |
+| Missing actor context | `UNAUTHENTICATED` |
+| Wrong tenant or missing permission | `FORBIDDEN` |
+| Retrieval throws or rejects | `CATALOG_UNAVAILABLE` |
+| Non-array result or invalid candidate collection | `INVALID_CATALOG_DATA` |
+| More than 1,000 candidates | `CANDIDATE_OVERFLOW` |
+| Valid authorized operation, including empty results | `ALLOW` |
+
+Failures carry an empty recommendations array and their decision identifies the failure. HTTP response mapping remains future integration work.
+
+### Local implementation evidence
+
+The workstation ran Darwin arm64, Node.js 24.22.0 with native TypeScript stripping, TypeScript 5.9.3, and `@types/node` 24.9.2. The results below are from the UE-003-A implementation record. Durations come from the Node test runner.
+
+| Gate | Observed result | Duration | Exit |
+| --- | --- | ---: | ---: |
+| Fresh baseline before implementation | 22 passed | 94.584166 ms | 0 |
+| Validator RED | V01 failed with `ERR_ASSERTION` using `deepStrictEqual` | 79.360959 ms | 1 |
+| Validator GREEN | 46 passed | 165.759333 ms | 0 |
+| Validator strict verification | Ten files, zero diagnostics, zero emitted files | — | 0 |
+| Service RED | S01 failed with `ERR_ASSERTION` using `deepStrictEqual` | 87.825666 ms | 1 |
+| Service GREEN | 62 passed | 129.97075 ms | 0 |
+| Final regression after source review | 62 passed | 159.774584 ms | 0 |
+| Final strict verification | Twelve files, zero diagnostics, zero emitted files | — | 0 |
+
+All passing test runs had zero failures, skips, and cancellations. V01 expected `{ valid: true, value: { budgetCents: 30000, weeklyHours: 6, knownSkills: ["python"] } }`. The rejecting stub returned `{ valid: false }`. S01 expected recommendation IDs `["offer-a", "offer-b"]`. The empty service stub returned `[]`, and S01 reached the result assertion before its repository call check.
+
+The baseline command is recorded in the Day 3 closeout above. Validator GREEN ran the four baseline suites plus the validator suite. Its strict check used the twelve-file command below with the service implementation and service test paths omitted.
+
+```sh
+node --test --test-name-pattern="V01" tests/recommendation.validation.test.ts
+
+node --test \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts
+
+node --test --test-name-pattern="S01" tests/recommendation.service.test.ts
+
+node --test \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts \
+  tests/recommendation.service.test.ts
+
+/opt/homebrew/bin/tsc --noEmit --strict --target ES2022 \
+  --module preserve --moduleResolution bundler --verbatimModuleSyntax \
+  --erasableSyntaxOnly --allowImportingTsExtensions \
+  --types node --typeRoots /opt/homebrew/lib/node_modules/ts-node/node_modules/@types \
+  src/platform/identity/authorization.policy.ts \
+  src/identity/authorization.policy.ts \
+  src/applications/academy/catalog/catalog-read.service.ts \
+  src/applications/academy/recommendations/recommendation.policy.ts \
+  src/applications/academy/recommendations/recommendation.validation.ts \
+  src/applications/academy/recommendations/recommendation.service.ts \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts \
+  tests/recommendation.service.test.ts
+```
+
+The final inventory comprised four original authorization tests, five shared authorization tests, five catalog-read tests, eight policy tests, 24 validator tests, and 16 service tests. Each test below passed in the final regression.
+
+| Validation test | Observed coverage |
+| --- | --- |
+| V01 | Daniel's request and copied skills |
+| V02 | Inclusive request boundaries, empty and maximum skill sets, and null-prototype records |
+| V03 | Invalid request shapes, inherited fields, and accessors |
+| V04 | Invalid budgets |
+| V05 | Invalid weekly hours |
+| V06 | Non-array skill collections |
+| V07 | More than 32 skills |
+| V08 | Invalid skill identifiers |
+| V09 | Duplicate skills |
+| V10 | Sparse and accessor-based skill arrays |
+| V11 | Explicit candidate projection and frozen input preservation |
+| V12 | Empty catalogs, inclusive candidate field boundaries, and EUR |
+| V13 | Non-array, sparse, and accessor-based collections |
+| V14 | Invalid candidate shapes, extra fields, and accessors |
+| V15 | Each missing required candidate field |
+| V16 | Invalid offer IDs |
+| V17 | Invalid and out-of-scope tenant IDs |
+| V18 | Invalid titles |
+| V19 | Invalid prices |
+| V20 | Malformed currencies |
+| V21 | Invalid study hours |
+| V22 | Invalid prerequisite collections and identifiers |
+| V23 | Duplicate prerequisites |
+| V24 | Duplicate offer IDs |
+
+| Service test | Observed coverage |
+| --- | --- |
+| S01 | Daniel's two ranked offers, facts, and three fixed reasons |
+| S02 | Missing trusted actor |
+| S03 | Missing actor ID or tenant |
+| S04 | Cross-tenant request |
+| S05 | Missing catalog-read permission |
+| S06 | Invalid input takes precedence over missing actor |
+| S07 | Rejected promise and synchronous repository failure |
+| S08 | Non-array repository response |
+| S09 | Mixed-tenant catalog rejected in full |
+| S10 | Malformed catalog rejected in full |
+| S11 | Duplicate offer IDs |
+| S12 | 1,000 valid records and ten deterministic results |
+| S13 | Accessor-based fixtures of 1,001 and 1,200 records returned `CANDIDATE_OVERFLOW` |
+| S14 | Stable ranking across retrieval orders and EUR exclusion |
+| S15 | Ten highest-ranked results from fifteen suitable offers |
+| S16 | Successful empty catalog and no-suitable-offer cases |
+
+S06 paired invalid input with absent actor context. Every authorized fixture asserted one repository call with `["academy-a", 1001]`, and S02–S06 asserted zero calls. S13 checks the overflow decision and empty recommendations. Source inspection establishes that overflow checking precedes candidate validation, since descriptor inspection itself can occur without invoking a getter.
+
+### Security review and residual risks
+
+- **Source inspection.** Request validation runs before authorization. The shared policy checks trusted actor context and the requested tenant with the Academy-owned permission. The service captures `actor.tenantId` before awaiting one repository call with limit 1,001. The 1,001st record signals overflow. A response above 1,000 is rejected before candidate validation or ranking.
+- **Source inspection.** The service checks all candidate records for schema, exact tenant labels, and unique offer IDs before it invokes the policy. It compares bounded safe-integer cents and rejects sparse arrays, duplicate skills, and unsupported record accessors. The validators copy the arrays and project explicit fields. Plain data is the supported boundary. Arbitrary in-process proxies fall outside it.
+- **Observed in tests.** Repository failures returned `CATALOG_UNAVAILABLE` with empty recommendations and no internal error details. Bad data and overflow returned their specific failure decisions without partial results. Valid empty results returned `ALLOW`.
+- **Authentication and storage.** A future authenticated entry point must establish the trusted actor. The service validates tenant labels in returned data. Database-level tenant isolation, active-record selection, and authoritative factual correctness require a real adapter and storage-level evidence.
+- **Adapter deadlines and bounds.** The service awaits the adapter and supplies a retrieval limit. Deadlines, cancellation, and source-enforced retrieval limits remain open. The adapter can allocate an oversized response before the service rejects it. Request body-size enforcement belongs to the future transport. Query cost, external resource use, production observability, incident recovery, and reliability remain unverified.
+- **Standalone validation and oversized objects.** The exported candidate validator walks its entire input collection if every record is valid. The 1,000 bound is enforced by the service before the validator runs. Both record validators use `Reflect.ownKeys()`, which enumerates and materializes all own keys before rejecting excess fields. Oversized objects can incur time and temporary allocation before rejection. Ordinary accessor checks apply to plain data. System-wide CPU, memory, and network bounds and isolation from arbitrary in-process code require controls outside these checks.
+
+The guided source review found no material defect requiring immediate correction within the accepted plain-data and trusted-actor boundary.
+
+### Application-side costs
+
+Let `K` be declared learner skills, `P` actor permissions, `N` candidate records, `R` the maximum prerequisites per record, `M` suitable candidates, `S` total projected recommendation size before truncation, and `W` implementation-dependent sorting workspace. With bounded field lengths, schema-sized records, ordinary hashing, and comparison sorting, application-side time is `O(K + P + N(1 + R) + M log M + S)`. The operation copies validated learner skills, scans permissions, and validates candidates and prerequisites. The policy builds a skill set, filters candidates, sorts suitable records, and projects all suitable records and their prerequisite arrays before the service slices up to ten references. Rejecting oversized records can add work proportional to their own key counts.
+
+Conservative additional memory for schema-sized inputs is `O(K + N(1 + R) + M + S + W)`. This includes the validated request, skill membership and duplicate sets, `O(N)` candidate IDs, `O(N(1 + R))` validated candidates and copied prerequisites, `O(M)` suitable references, and `O(S)` output projections and copied prerequisites. The original response is separate and can coexist with the validated copies and projections. Peak live memory is the storage held at once. Cumulative allocations also count short-lived descriptors, key arrays, and sets. The output cap limits returned record count, while all `M` suitable records undergo intermediate ranking and projection. A bounded top-ten ranking structure is a future optimization option. Repository execution, transport parsing, external calls, and serialized byte sizes are separate costs. Node test-run durations provide no request-latency or production-capacity evidence.
+
+### Timing and evidence boundaries
+
+UE-003-A reported **181 seconds** from the preflight timestamp at 14:20:34 to final preservation at 14:23:35 on December 12, 2026, Panama time. The interval excluded the initial attachment read and the final write-up. It is a partial coding-agent execution interval and does not measure total Day 4 engineering or learning time. [Flexible timing governance](../AGENTS.md#start-and-authorization)
+
+### Shadow Carlos guided engineering defense
+
+| Audience | Prepared explanation |
+| --- | --- |
+| Technical interviewer | I compose shared authorization and deterministic suitability in an Academy-owned service. I validate unknown input and authorize before protected retrieval, then verify candidate integrity and apply the workload and output bounds. |
+| Customer | We establish which offers Daniel can access and recommend courses that fit his declared budget, schedule, and skills. A valid empty result and an unavailable catalog have distinct outcomes. |
+| Executive | This increment extends verified components. The next investment is evidence for actual authentication, authoritative data integration, and operational readiness. |
+| Senior and Staff Engineer | I keep permission selection and suitability in the Academy and shared authorization independent of it. Rejecting oversized or invalid catalogs protects ranking integrity. Application tests establish local behavior. Database isolation, production reliability, and reuse across domains each require direct evidence. |
+| Forward Deployed Engineer | For a Retail advisor, I would reuse shared authorization, adapt boundary validation, extend a Retail-owned repository contract, and keep Retail suitability policy separate. Actual Retail transfer remains unverified. |
+
+The in-process deterministic design fits explicit suitability rules. LLM-assisted discovery and explanation remain options with evaluation and authority safeguards. A separate recommendation service requires a justified operational boundary and adds network and failure costs.
+
+| Guided incident scenario | Current behavior and customer consequence | Proposed investigation and verification owner |
+| --- | --- | --- |
+| Mixed-tenant response | `INVALID_CATALOG_DATA` withholds all recommendations. | The adapter owner traces tenant provenance and queries. The database owner verifies storage isolation. |
+| Candidate overflow | `CANDIDATE_OVERFLOW` withholds a ranking that could otherwise omit a suitable offer. | The adapter owner checks the source limit and records returned. The Academy owner reviews expected catalog volume and verifies boundary cases. |
+| Repository outage | A throw or rejection returns `CATALOG_UNAVAILABLE`, so the customer receives an unavailable outcome. | The adapter owner investigates storage connectivity and verifies failure classification. |
+| Nonresponding repository | The await can remain pending and the customer can be left waiting. | The adapter owner designs and tests a source deadline and cancellation. The entry-point owner verifies a bounded customer response. |
+
+In guided reviews, listen to the concern, agree on the objective, explain the technical distinction, and offer an evidence-based decision with clear trade-offs and accurate claims. Keep depth, ownership, and evidence status separate. All ten guided checkpoints are complete. Guided explanation, guided design, coding-agent implementation, and automated verification are recorded evidence. Independent human implementation, debugging, mathematical defense, teaching, changed-case transfer, and retention remain unassessed. Independent benchmarks belong to the approved Weeks 3–4 plan. [Shadow Carlos knowledge transfer](adr/0001-evidence-driven-platform-extraction.md#shadow-carlos-knowledge-transfer)
+
+Day 4 supplies partial evidence for AC-01, AC-02, AC-03, A3-AC06, and A3-AC08. All 42 canonical criteria remain **PLANNED**. A3-AC15 requires actual Retail transfer. A3-AC16 requires documentation accuracy and publication reconciliation. Extraction equivalence, CI, and production operation also remain unverified. Evidence-Driven Platform Extraction is the project's internal approach. It retains the modular monolith default, domain-owned permissions and policy, shared platform independence, deterministic backend authority, and cross-domain transfer evidence before reuse claims. [Acceptance criteria](acceptance-criteria.md), [ADR-0001](adr/0001-evidence-driven-platform-extraction.md)
+
+### Day 5 readiness
+
+Day 5 is ready for discovery and design only. Daniel has suitable recommendations and wants to know whether he is formally eligible and can purchase a selected course. Discovery covers eligibility rules, authoritative pricing, required approvals, verified simulated purchase, and the prerequisites and handoff for durable enrollment. Reconcile the exact scope with the approved roadmap and define ownership, failure paths, and verification obligations before proposing a bounded increment. Implementation and publication each require separate authorization.
 
 ## Limits and community direction
 

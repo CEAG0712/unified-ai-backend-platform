@@ -2,7 +2,7 @@
 <p align="center"><strong>Build once. Adapt intelligently. Verify rigorously.</strong></p>
 <p align="center">Created by Carlos Arosemena</p>
 
-**Status · Engineering prototype** | **Academy · Components verified locally** | **License · Apache 2.0**
+**Status · Engineering prototype** | **Academy · Authorized recommendations verified locally** | **License · Apache 2.0**
 
 Engineering teams repeatedly build identity, authorization, model integration, knowledge retrieval, durable execution, recovery, observability, and infrastructure for new AI applications. This reusable AI backend engineering prototype is designed to reduce that duplicated work and make trustworthy application development more repeatable.
 
@@ -17,7 +17,7 @@ The platform is intended for developers, engineering teams, and forward deployed
 
 ## Designed architecture
 
-Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. The advisor recommends authorized offers. The backend checks formal eligibility and authoritative pricing, verifies a simulated purchase, and persists the enrollment obligation before acknowledging it. A worker executes the purchase-backed enrollment, verifies provider access, and reconciles uncertain outcomes before any retry.
+Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. The locally verified service recommends authorized offers from a synthetic catalog. The planned workflow continues through formal eligibility, authoritative pricing and approval, verified simulated purchase, and durable enrollment. It then verifies provider access, reconciles uncertain outcomes before retries, and records financial audit and telemetry.
 
 ```mermaid
 flowchart TD
@@ -55,19 +55,19 @@ flowchart TD
 | Area | Current evidence |
 | --- | --- |
 | Initial publication | Twelve tracked files comprising eleven engineering foundation files and the Apache-2.0 [LICENSE](LICENSE). |
-| Inherited verification | Predecessor repositories passed 66 top-level tests and two P1 subtests. Unified Platform integration tests and CI are planned. |
+| Inherited verification | Predecessor repositories passed 66 top-level tests and two P1 subtests. Full-workflow integration tests and CI are planned. |
 | Design scope | 32 historical capability groups, 42 planned acceptance criteria, and eleven candidate applications. |
-| Delivery | The Academy workflow is designed. The Day 3 checkpoint supplies locally verified component evidence. The runnable platform, AWS deployment, benchmarks, and adoption evidence are ahead. |
+| Delivery | The Academy workflow is designed. Day 4 locally verified authorized enriched recommendations with synthetic catalog fixtures. The integrated platform, AWS deployment, benchmarks, and adoption evidence are ahead. |
 
-The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The [development roadmap](docs/PROGRESS.md) next proposes authorized enriched recommendations, followed by verified simulated purchase, durable enrollment, and recovery. It then covers reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements.
+The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. Day 5 is ready for discovery and design. The roadmap covers verified simulated purchase, durable enrollment, recovery, reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements. [Development roadmap](docs/PROGRESS.md)
 
 ## Current implementation checkpoint
 
-The Day 3 checkpoint contains reusable tenant and permission authorization, Academy catalog-read enforcement exercised with synthetic repository adapters, and deterministic course suitability and ranking over validated candidate fixtures. The authorization compatibility wrapper preserves the original interface and regression behavior.
+The published Day 3 checkpoint at `172c16e8963db25955947dbc93dd820e8452e39d` contains shared tenant and permission authorization, Academy catalog-read enforcement exercised with synthetic repositories, and deterministic course suitability and ranking. The authorization compatibility wrapper preserves the original interface and regression behavior. The narrow catalog service remains separate and unchanged.
 
-The recommendation policy filters by currency, budget, weekly study availability, and exact declared prerequisites. It ranks suitable offers and projects catalog facts. The local implementation passed 22 automated tests and strict eight-file TypeScript verification. [ADR-0001 — Evidence-Driven Platform Extraction](docs/adr/0001-evidence-driven-platform-extraction.md) governs the application and platform boundaries.
+The Day 4 operation validates the learner request at runtime and reuses shared tenant authorization with the Academy-selected `catalog:read` permission. It retrieves enriched offers through an injected repository contract exercised with synthetic fixtures. It requests up to 1,001 records to detect overflow, rejects catalogs above 1,000 candidates, and validates every candidate's fields and tenant before ranking. It reuses the deterministic recommendation policy and returns up to ten ranked results. [Recommendation service](src/applications/academy/recommendations/recommendation.service.ts)
 
-The evidence covers components under controlled local conditions. Real authentication, enriched authorized catalog integration, database isolation, AI integration, durable execution, clean-checkout reproducibility, CI, and production readiness remain outstanding.
+The local checkpoint passed 62 automated tests, comprising 22 existing regressions, 24 validation tests, and 16 service tests. Strict verification passed across 12 TypeScript files with zero new dependencies. Day 4 GitHub publication follows the controlled release process. Confluence publication is a separately authorized step. HTTP authentication, an authoritative database adapter, database isolation, AI integration, durable execution, clean-checkout reproducibility, CI, and production verification remain outstanding. [Day 4 evidence](docs/PROGRESS.md#day-4--authorized-enriched-recommendations), [ADR-0001](docs/adr/0001-evidence-driven-platform-extraction.md)
 
 ## Explore the foundation
 
