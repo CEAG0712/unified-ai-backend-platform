@@ -2,7 +2,7 @@
 <p align="center"><strong>Build once. Adapt intelligently. Verify rigorously.</strong></p>
 <p align="center">Created by Carlos Arosemena</p>
 
-**Status · Engineering prototype** | **Academy · Authorized recommendations verified locally** | **License · Apache 2.0**
+**Status · Engineering prototype** | **Academy · Recommendations and purchase prerequisites verified locally** | **License · Apache 2.0**
 
 Engineering teams repeatedly build identity, authorization, model integration, knowledge retrieval, durable execution, recovery, observability, and infrastructure for new AI applications. This reusable AI backend engineering prototype is designed to reduce that duplicated work and make trustworthy application development more repeatable.
 
@@ -17,13 +17,13 @@ The platform is intended for developers, engineering teams, and forward deployed
 
 ## Designed architecture
 
-Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. The locally verified service recommends authorized offers from a synthetic catalog. The planned workflow continues through formal eligibility, authoritative pricing and approval, verified simulated purchase, and durable enrollment. It then verifies provider access, reconciles uncertain outcomes before retries, and records financial audit and telemetry.
+Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. Day 4 locally verified authorized recommendations. In Day 5, Daniel selects AI Backend Foundations, and synthetic authorities provide formal eligibility, the applicable price, consent, approval and simulated purchase evidence. The verification service checks these facts before returning business prerequisites. Durable enrollment admission is the next intended boundary. Provider execution, reconciliation of uncertain effects, verified access and audit are planned downstream stages.
 
 ```mermaid
 flowchart TD
     Learner["Synthetic Academy learner"] --> Catalog["Authorized recommendations"]
     Catalog -.-> AI["Optional AI and authorized tools"]
-    Catalog --> Gate["Backend verifies eligibility, price and purchase"]
+    Catalog --> Gate["Backend verifies eligibility, price, consent, approval and purchase"]
     Gate --> Store[("Durable admission in PostgreSQL")]
     Store --> Worker["Authorized provider execution"]
     Worker -->|"confirmed"| Outcome["Verified access and audit"]
@@ -57,9 +57,9 @@ flowchart TD
 | Initial publication | Twelve tracked files comprising eleven engineering foundation files and the Apache-2.0 [LICENSE](LICENSE). |
 | Inherited verification | Predecessor repositories passed 66 top-level tests and two P1 subtests. Full-workflow integration tests and CI are planned. |
 | Design scope | 32 historical capability groups, 42 planned acceptance criteria, and eleven candidate applications. |
-| Delivery | The Academy workflow is designed. Day 4 locally verified authorized enriched recommendations with synthetic catalog fixtures. The integrated platform, AWS deployment, benchmarks, and adoption evidence are ahead. |
+| Delivery | Day 4 locally verified authorized enriched recommendations. Day 5 locally verified business prerequisites for a simulated purchase. Integrated execution, AWS deployment, benchmarks and adoption evidence are ahead. |
 
-The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. Day 5 is ready for discovery and design. The roadmap covers verified simulated purchase, durable enrollment, recovery, reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements. [Development roadmap](docs/PROGRESS.md)
+The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The next intended core boundary is discovery and design for durable enrollment admission, subject to separate authorization. The roadmap covers recovery, reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements. [Development roadmap](docs/PROGRESS.md)
 
 ## Current implementation checkpoint
 
@@ -67,7 +67,11 @@ The published Day 3 checkpoint at `172c16e8963db25955947dbc93dd820e8452e39d` con
 
 The Day 4 operation validates the learner request at runtime and reuses shared tenant authorization with the Academy-selected `catalog:read` permission. It retrieves enriched offers through an injected repository contract exercised with synthetic fixtures. It requests up to 1,001 records to detect overflow, rejects catalogs above 1,000 candidates, and validates every candidate's fields and tenant before ranking. It reuses the deterministic recommendation policy and returns up to ten ranked results. [Recommendation service](src/applications/academy/recommendations/recommendation.service.ts)
 
-The local checkpoint passed 62 automated tests, comprising 22 existing regressions, 24 validation tests, and 16 service tests. Strict verification passed across 12 TypeScript files with zero new dependencies. Day 4 GitHub publication follows the controlled release process. Confluence publication is a separately authorized step. HTTP authentication, an authoritative database adapter, database isolation, AI integration, durable execution, clean-checkout reproducibility, CI, and production verification remain outstanding. [Day 4 evidence](docs/PROGRESS.md#day-4--authorized-enriched-recommendations), [ADR-0001](docs/adr/0001-evidence-driven-platform-extraction.md)
+The Day 4 local checkpoint passed 62 automated tests, comprising 22 existing regressions, 24 validation tests, and 16 service tests. Strict verification passed across 12 TypeScript files with zero new dependencies. [Day 4 evidence](docs/PROGRESS.md#day-4--authorized-enriched-recommendations), [ADR-0001](docs/adr/0001-evidence-driven-platform-extraction.md)
+
+The Day 5 operation validates three request selectors and reuses shared authorization with the Academy-owned `purchase:verify` permission. It checks five read-shaped authorities in order: eligibility, pricing, consent, approval and simulated purchase. Consent must match the requested quote, applicable price and currency. Matching evidence returns explicit verified prerequisites. An uncertain purchase returns a reconciliation-required decision. The tested reference behavior issues no payment or enrollment commands. [Purchase verification validator](src/applications/academy/purchases/purchase-verification.validation.ts), [Purchase verification service](src/applications/academy/purchases/purchase-verification.service.ts)
+
+The Day 5 local checkpoint passed **98 top-level tests**: 62 existing regressions, eight new validator tests and twenty-eight new service tests. Strict sixteen-file TypeScript verification passed with zero new dependencies. Real authentication, authoritative storage and database isolation, AI integration, durable admission, recovery, clean-checkout reproduction, CI and production readiness remain outstanding. GitHub publication follows the controlled release process. Confluence publication is a separately authorized verification step. [Day 5 evidence](docs/PROGRESS.md#day-5--academy-business-prerequisite-verification)
 
 ## Explore the foundation
 

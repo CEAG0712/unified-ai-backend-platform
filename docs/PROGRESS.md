@@ -1,6 +1,6 @@
 # Development roadmap
 
-The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f829bf44c34f2ba2178`. Day 3 added locally verified Academy and shared authorization components. Day 4 locally verified the Academy's authorized enriched recommendation operation with synthetic repositories. The integrated Academy workflow, reproducible local provisioning, CI, and deployed infrastructure remain planned.
+The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f829bf44c34f2ba2178`. Day 3 added locally verified Academy and shared authorization components. Day 4 locally verified the Academy's authorized enriched recommendation operation with synthetic repositories. Day 5 locally verified the Academy's UE-004-A business prerequisite verification with synthetic authorities. The integrated Academy workflow, reproducible local provisioning, CI, and deployed infrastructure remain planned.
 
 ## Evidence today
 
@@ -11,6 +11,7 @@ The **Day 2 documentation foundation** was published at `003d874f1e7bdbdf29cd2f8
 | Architecture | The design uses a modular monolith, PostgreSQL for authoritative records, deterministic business authority, durable enrollment admission, and reconciliation of uncertain provider effects. |
 | Scope | 32 historical capability groups, twelve effective Addendum 3 amendments, and eleven candidate applications. All 42 acceptance criteria remain PLANNED. |
 | Day 4 recommendation operation | 62 local tests passed and strict twelve-file TypeScript verification passed. The Academy service validates requests and catalog data, enforces authorized retrieval, and ranks suitable offers using the existing policy. |
+| Day 5 purchase prerequisite verification | 98 local top-level tests passed and strict sixteen-file TypeScript verification passed. The Academy verifies synthetic eligibility, applicable pricing, consent, approval and purchase evidence, returning explicit verified prerequisites or a failure decision. Durable admission and provider execution remain planned. |
 
 The Day 2 engineering closeout was accepted separately from Confluence publication. Four primary nuggets were published and verified in Confluence. Nuggets 05–14 and the remaining sub-increments are outstanding.
 
@@ -18,7 +19,7 @@ The Day 2 engineering closeout was accepted separately from Confluence publicati
 
 | Phase | Intended outcome and evidence |
 | --- | --- |
-| Core Academy workflow | Implement authorized recommendations and verified simulated purchases, followed by durable enrollment admission, provider execution, reconciliation, and audited access. Prove tenant isolation, denial paths, concurrent replay, business uniqueness, stale-worker handling, and restart recovery. |
+| Core Academy workflow | Build on locally verified authorized recommendations and synthetic purchase prerequisites. Next design durable enrollment admission, followed by provider execution, reconciliation and audited access. Prove tenant isolation, denial paths, concurrent replay, business uniqueness, stale-worker handling, and restart recovery. |
 | Repeatable development and CI | Provide Docker, PostgreSQL, and deterministic adapters. Verify clean-checkout onboarding, reproduce TDD evidence, and run approved checks in isolated CI. Consider optional LocalStack after verifying version, API coverage, licensing, and entitlement. |
 | Bounded AI integration | Keep model providers interchangeable. Integrate a read-only catalog tool through MCP and bounded LangChain orchestration, with validated outputs, scoped permissions, unauthorized-denial tests, and a deterministic path. Evaluate LangGraph, permission-aware retrieval, and a native SDK adapter where justified. |
 | Portability and reuse | Use a bounded retail advisor as the second application. Measure shared components, onboarding effort, new domain code, shared contract results, and integration friction. Separately prove contract and failure equivalence for in-process and extracted catalog adapters. |
@@ -148,7 +149,7 @@ Historical reported execution intervals were 45 seconds for UE-002-B, 70 seconds
 
 ## Day 4 — Authorized Enriched Recommendations
 
-Day 4 engineering and guided learning were accepted with evidence caveats. UE-003-A was verified locally at the Day 4 engineering checkpoint. Day 3 was published at `172c16e8963db25955947dbc93dd820e8452e39d`. Its consolidated Confluence archive was published and accepted with evidence caveats. The Day 4 GitHub release follows the controlled publication process. The Day 4 Confluence archive requires a verified GitHub publication checkpoint and separate authorization. The Day 2 publication caveat above continues to apply.
+Day 4 engineering and guided learning were accepted with evidence caveats. UE-003-A was verified locally at the Day 4 engineering checkpoint. Day 3 was published at `172c16e8963db25955947dbc93dd820e8452e39d`. Its consolidated Confluence archive was published and accepted with evidence caveats. The Day 4 GitHub release was verified at `c256f3f6f7a7cd49dab201e165777c063c87745b` at its controlled publication checkpoint. The accepted Day 4 consolidated Confluence archive status carries forward with evidence caveats. The Day 2 publication caveat above continues to apply.
 
 ### Day 4 nugget record
 
@@ -384,12 +385,325 @@ In guided reviews, listen to the concern, agree on the objective, explain the te
 
 Day 4 supplies partial evidence for AC-01, AC-02, AC-03, A3-AC06, and A3-AC08. All 42 canonical criteria remain **PLANNED**. A3-AC15 requires actual Retail transfer. A3-AC16 requires documentation accuracy and publication reconciliation. Extraction equivalence, CI, and production operation also remain unverified. Evidence-Driven Platform Extraction is the project's internal approach. It retains the modular monolith default, domain-owned permissions and policy, shared platform independence, deterministic backend authority, and cross-domain transfer evidence before reuse claims. [Acceptance criteria](acceptance-criteria.md), [ADR-0001](adr/0001-evidence-driven-platform-extraction.md)
 
-### Day 5 readiness
+### Day 5 readiness at the Day 4 closeout
 
-Day 5 is ready for discovery and design only. Daniel has suitable recommendations and wants to know whether he is formally eligible and can purchase a selected course. Discovery covers eligibility rules, authoritative pricing, required approvals, verified simulated purchase, and the prerequisites and handoff for durable enrollment. Reconcile the exact scope with the approved roadmap and define ownership, failure paths, and verification obligations before proposing a bounded increment. Implementation and publication each require separate authorization.
+At the Day 4 closeout, Day 5 was ready for discovery and design only. Daniel has suitable recommendations and wants to know whether he is formally eligible and can purchase a selected course. Discovery covers eligibility rules, authoritative pricing, required approvals, verified simulated purchase, and the prerequisites and handoff for durable enrollment. Reconcile the exact scope with the approved roadmap and define ownership, failure paths, and verification obligations before proposing a bounded increment. Implementation and publication each require separate authorization.
+
+
+## Day 5 — Academy Business Prerequisite Verification
+
+Carlos accepted the locally verified UE-004-A engineering checkpoint and all ten guided learning nuggets with evidence caveats. Day 5 administrative closure follows the controlled GitHub release and a separately authorized consolidated Confluence archive verification. This evidence ledger records the local checkpoint.
+
+### Day 5 nugget record
+
+| Nugget | Accepted guided learning checkpoint |
+| --- | --- |
+| 01 | Business discovery: distinguish suitability from authoritative transaction prerequisites. |
+| 02 | Formal eligibility: establish trusted evidence, explicit decisions and unresolved policy assumptions. |
+| 03 | Authoritative pricing: identify applicable quote, money representation and customer agreement. |
+| 04 | Approval and purchase evidence: distinguish intention, consent, authorization, verified success and uncertainty. |
+| 05 | Domain contracts and ownership: trace field origin, content, purpose, authority, operation and downstream use. |
+| 06 | Service orchestration and alternatives: compare modular deterministic coordination, distributed services and AI-directed orchestration. |
+| 07 | TDD and bounded implementation proposal: define the reference rules, tests, scope and verification gates. |
+| 08 | Actual UE-004-A implementation and source review: inspect validators, service, tests, context snapshots, security and mathematical costs. |
+| 09 | Senior, Staff and FDE defense: connect actual source to engineering judgment, simulated incidents, executive communication, customer discovery and changed-domain transfer. |
+| 10 | Completeness, evidence and controlled closeout: reconcile actual evidence, preserve amendments and plan separately authorized publication. |
+
+### Accepted scope and Daniel's synthetic transaction
+
+Daniel has a declared $300 USD budget, six weekly study hours and Python skills. Day 4 ranked `offer-a` (AI Backend Foundations) ahead of `offer-b` (Python API Engineering). Suitability establishes which options fit his profile. Formal eligibility, the applicable price, recorded consent, approval and purchase evidence each have their own authority. The trusted internal actor is `daniel` from `academy-a`. His request selects these three identifiers:
+
+```json
+{
+  "offerId": "offer-a",
+  "quoteId": "quote-v1",
+  "purchaseId": "purchase-001"
+}
+```
+
+| Authority | Canonical synthetic evidence |
+| --- | --- |
+| Eligibility | `ELIGIBLE` under `eligibility-v1` |
+| Pricing | Applicable `quote-v1` for 30,000 USD cents |
+| Consent | Recorded agreement to the same quote, amount and currency |
+| Approval | `SATISFIED` under `approval-v1`, reference `approval-001` |
+| Purchase | `purchase-001` with matching `SUCCEEDED` evidence |
+
+The journey proceeds from authorized recommendations through eligibility, pricing, consent, approval and verified simulated purchase, then durable admission, provider execution, reconciliation, verified access and audit. The recommendation and prerequisite-verification components have local synthetic evidence. Future admission independently enforces authorization, evidence validity and atomic business invariants. The projection conveys prerequisite facts at verification time. Real receipts, attestations, reusable authorization and provider access require their own mechanisms.
+
+### Contracts, dependencies and ownership
+
+The Academy component uses plain TypeScript and Node's native type stripping. It reuses `TrustedActor` and `authorizeTenantAction()` with the Academy-owned `purchase:verify` permission. `AcademyPurchaseVerificationService` takes `PurchaseVerificationAuthorities` by constructor injection. The port methods `findEligibility`, `resolveApplicablePrice`, `findConsent`, `findApproval` and `findPurchase` each return `Promise<unknown>`.
+
+| Runtime record | Exact own enumerable data fields |
+| --- | ---: |
+| `PurchaseVerificationRequest` | 3 |
+| `EligibilityEvidence` | 5 |
+| `PricingEvidence` | 5 |
+| `ConsentEvidence` | 6 |
+| `ApprovalEvidence` | 7 |
+| `PurchaseEvidence` | 8 |
+
+Purchase evidence requires `tenantId`, `learnerId`, `offerId`, `purchaseId`, `quoteId`, `amountCents`, `currency` and `outcome`. The validators accept ordinary and null-prototype records. They check the exact own-key count and require each expected key as an own enumerable data property. They reject inherited fields, ordinary accessors without invoking getters, unsupported prototypes, symbol extras, hidden fields and additional keys. Identifiers use 1–128 UTF-16 code units without surrounding whitespace. Amounts must be safe integers from 0 through 100,000,000 cents inclusive. The fixture contract accepts literal `USD` and exact decision literals. Valid data is projected into fresh records. TypeScript `readonly` is a compile-time constraint. Arbitrary executable objects and Proxy reflection traps remain outside the supported boundary.
+
+| Disposition | Day 5 decision |
+| --- | --- |
+| REUSE | Shared trusted actor and tenant authorization |
+| ADAPT | Descriptor-based validation, result unions, dependency injection and fail-early sequencing |
+| EXTEND | Academy-owned prerequisite-verification contracts and coordination |
+| KEEP SEPARATE | Suitability, eligibility, applicable pricing, consent, approval, purchase verification and future admission |
+| OMIT | Speculative platform abstractions, unnecessary microservices, AI financial authority, live payment and entitlement execution |
+
+ADR-0001 remains accepted. Business permissions, entities and orchestration stay within the Academy module. Logical authority boundaries do not require separate physical services. The designed target remains a TypeScript/NestJS modular monolith with PostgreSQL and deterministic adapters. Real adapters, HTTP integration and demonstrated Retail transfer remain future evidence. Historical capability 2, **Eligibility, price, payment evidence, approval**, is `IMPLEMENT`, priority `A`, ownership `OWN`, with partial synthetic implementation evidence. Target depth, ownership and demonstrated proficiency are separate. The historical register retains 32 groups (13 IMPLEMENT, 5 DESIGN, 12 PRACTICE, 2 DEFER), twelve effective Addendum 3 amendments, thirteen roadmap groups A3-01–A3-13 and eleven candidate applications. Conditional and deferred boundaries remain governed by those records. [ADR-0001](adr/0001-evidence-driven-platform-extraction.md), [Capability register](capability-register.md)
+
+### Verified source inventory
+
+| File | SHA-256 | Bytes | Lines |
+| --- | --- | ---: | ---: |
+| [Purchase verification validator](../src/applications/academy/purchases/purchase-verification.validation.ts) | `b8ff3f511fbe40aa9a1a7704a126b4a3b8fa7661e077cadac5712d57c417d104` | 6,998 | 190 |
+| [Purchase verification service](../src/applications/academy/purchases/purchase-verification.service.ts) | `5bf2d5f28797729542154415521e71a081bb22fa368e14653652c0705f0f71dd` | 7,483 | 215 |
+| [Validation tests](../tests/purchase-verification.validation.test.ts) | `1454a36e7381ab453bc9159fe19df81703e734eabab3f3b37d7d43a3f1d3fe16` | 7,451 | 176 |
+| [Service tests](../tests/purchase-verification.service.test.ts) | `7d8ee5f3a1cde86b524844dd177a3f13e2c2723b5d4083edfe2559933ee69cf4` | 16,500 | 361 |
+| **Total** | | **38,432** | **942** |
+
+The local increment added 405 implementation lines and 537 test lines with zero new dependencies.
+
+### Observed decision behavior
+
+The service validates the request before checking authorization. It captures canonical scalar values before the first await and gives each adapter a distinct context copy. It checks eligibility, resolves applicable pricing, compares consent to the requested and applicable quote and the authoritative amount and currency, verifies approval and checks exact simulated purchase evidence. The happy path reads each authority once. Each failed gate stops later calls and returns null prerequisites.
+
+| Boundary | Failure decisions |
+| --- | --- |
+| Request and authorization | `INVALID_REQUEST`, `UNAUTHENTICATED`, `FORBIDDEN` |
+| Eligibility | `INELIGIBLE`, `ELIGIBILITY_UNDETERMINED`, `INVALID_ELIGIBILITY_EVIDENCE` |
+| Pricing | `PRICING_UNDETERMINED`, `INVALID_PRICING_EVIDENCE` |
+| Consent | `CONSENT_NOT_ESTABLISHED`, `CONSENT_MISMATCH`, `INVALID_CONSENT_EVIDENCE` |
+| Approval | `APPROVAL_REQUIRED`, `APPROVAL_DENIED`, `APPROVAL_UNDETERMINED`, `INVALID_APPROVAL_EVIDENCE` |
+| Purchase | `PURCHASE_NOT_VERIFIED`, `RECONCILIATION_REQUIRED`, `INVALID_PURCHASE_EVIDENCE` |
+
+A valid matching `FAILED` purchase returns `PURCHASE_NOT_VERIFIED`. A valid matching `UNKNOWN` outcome, missing purchase evidence or unavailable purchase dependency yields `RECONCILIATION_REQUIRED`. This decision identifies work for a future reconciliation boundary. No retry or reconciliation runs inside this component, and the tested reference behavior issues no payment or enrollment commands.
+
+The canonical fixture returned a fresh ten-field prerequisites projection:
+
+```json
+{
+  "decision": "VERIFIED_PREREQUISITES",
+  "prerequisites": {
+    "tenantId": "academy-a",
+    "learnerId": "daniel",
+    "offerId": "offer-a",
+    "quoteId": "quote-v1",
+    "purchaseId": "purchase-001",
+    "amountCents": 30000,
+    "currency": "USD",
+    "eligibilityPolicyVersion": "eligibility-v1",
+    "approvalPolicyVersion": "approval-v1",
+    "approvalRef": "approval-001"
+  }
+}
+```
+
+### Historical TDD and strict verification
+
+These are UE-004-A implementation runs on Darwin arm64 with Node.js 24.22.0 native TypeScript stripping, TypeScript 5.9.3 and `@types/node` 24.9.2. Node durations and process wall times describe the local commands.
+
+| Gate | Node runner duration | Process wall time | Exit | Observed result |
+| --- | ---: | ---: | ---: | --- |
+| A — Six baseline suites | 121.869125 ms | 0.16 s | 0 | 62 pass, 0 fail |
+| B — BV01 intentional RED | 75.441333 ms | 0.11 s | 1 | Meaningful assertion failure |
+| C — Initial seven suites | 153.390875 ms | 0.19 s | 1 | 69 pass, BV08 failed |
+| C — Initial strict fourteen | — | 1.13 s | 2 | TS7022 at BV08 boundary |
+| C — Corrected seven suites | 160.725041 ms | 0.20 s | 0 | 70 pass, 0 fail |
+| C — Corrected strict fourteen | — | 1.12 s | 0 | Zero diagnostics, no emit |
+| D — BS01 intentional RED | 77.935042 ms | 0.11 s | 1 | Meaningful assertion failure |
+| E — First eight suites | 162.1165 ms | 0.20 s | 0 | 98 pass, 0 fail |
+| F — First strict sixteen | — | 1.14 s | 2 | TS2322 at BS27 fixture |
+| E/G — After fixture repair | 166.10575 ms | 0.20 s | 0 | 98 pass, 0 fail |
+| F/G — Strict after repair | — | 1.13 s | 0 | Zero diagnostics, no emit |
+| G — Final source-review regression | 170.444334 ms | 0.21 s | 0 | 98 pass, 0 fail |
+| G — Final strict sixteen | — | 1.16 s | 0 | Zero diagnostics, no emit |
+
+The final 98 top-level tests passed with zero failures, cancellations, skips or todo entries. BV01 intentionally expected a valid canonical request projection and observed `{ valid: false }`. BS01 intentionally expected the full successful prerequisites and observed `{ decision: "ELIGIBILITY_UNDETERMINED", prerequisites: null }`. Both reached business assertions. The first BV08 regression identified a specification inconsistency. TS7022 and TS2322 were compiler diagnostics on test fixtures.
+
+### Workstation verification commands
+
+The commands ran from the repository root with `/usr/bin/time -p`. The Day 4 six-suite inventory above is Gate A. Gate C added the new validation suite to those six and used the final strict command with the new purchase service and service-test paths omitted. Gate D and the final commands follow. Paths to the compiler and type library describe the installed workstation toolchain. Clean-checkout setup and CI reproduction remain separate evidence.
+
+```sh
+node --test --test-name-pattern="BV01" tests/purchase-verification.validation.test.ts
+
+node --test \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts \
+  tests/recommendation.service.test.ts \
+  tests/purchase-verification.validation.test.ts
+
+node --test --test-name-pattern="BS01" tests/purchase-verification.service.test.ts
+
+node --test \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts \
+  tests/recommendation.service.test.ts \
+  tests/purchase-verification.validation.test.ts \
+  tests/purchase-verification.service.test.ts
+
+/opt/homebrew/bin/tsc \
+  --noEmit \
+  --strict \
+  --target ES2022 \
+  --module preserve \
+  --moduleResolution bundler \
+  --verbatimModuleSyntax \
+  --erasableSyntaxOnly \
+  --allowImportingTsExtensions \
+  --types node \
+  --typeRoots /opt/homebrew/lib/node_modules/ts-node/node_modules/@types \
+  src/platform/identity/authorization.policy.ts \
+  src/identity/authorization.policy.ts \
+  src/applications/academy/catalog/catalog-read.service.ts \
+  src/applications/academy/recommendations/recommendation.policy.ts \
+  src/applications/academy/recommendations/recommendation.validation.ts \
+  src/applications/academy/recommendations/recommendation.service.ts \
+  tests/authorization.policy.test.ts \
+  tests/tenant-authorization.policy.test.ts \
+  tests/catalog-read.service.test.ts \
+  tests/recommendation.policy.test.ts \
+  tests/recommendation.validation.test.ts \
+  tests/recommendation.service.test.ts \
+  src/applications/academy/purchases/purchase-verification.validation.ts \
+  src/applications/academy/purchases/purchase-verification.service.ts \
+  tests/purchase-verification.validation.test.ts \
+  tests/purchase-verification.service.test.ts
+```
+
+### Regression inventory
+
+The 62 existing tests cover original authorization (4), shared authorization (5), catalog reads (5), deterministic recommendations (8), Day 4 validation (24) and Day 4 service behavior (16). The eight new validator tests and twenty-eight new service tests each run at the top level.
+
+| ID | Observed coverage |
+| --- | --- |
+| BV01 | Canonical request, fresh projection, supported null-prototype record and input preservation |
+| BV02 | Invalid non-record shapes, class instances and unsupported prototypes |
+| BV03 | Every missing required request field |
+| BV04 | Extra client-supplied authority fields |
+| BV05 | Identifier types, whitespace and UTF-16 bounds |
+| BV06 | Inherited fields and accessors; zero ordinary getter invocations |
+| BV07 | Symbol and hidden fields, including hidden required fields |
+| BV08 | Request snapshot and all five authority schemas, exact projections, eight-field purchase contract, missing/extra/renamed fields, malformed values, money bounds and zero ordinary getter invocations |
+
+| ID | Observed coverage |
+| --- | --- |
+| BS01 | Daniel's exact successful result through five ordered authorized reads |
+| BS02 | Missing actor; zero protected reads |
+| BS03 | Empty actor identity or tenant; zero reads |
+| BS04 | Cross-tenant request; zero reads |
+| BS05 | Missing purchase:verify permission; zero reads |
+| BS06 | Malformed request takes precedence over missing actor; zero reads |
+| BS07 | Matching negative eligibility; one read |
+| BS08 | Null, unresolved, throwing and rejected eligibility; one read |
+| BS09 | Wrong eligibility scope rejected before interpreting its decision; one read |
+| BS10 | Malformed eligibility evidence; one read |
+| BS11 | Applicable quote changes to 35,000 cents while consent remains at 30,000; three reads |
+| BS12 | Older quote remains applicable according to the synthetic authority; five reads and success |
+| BS13 | Invalid or mismatched pricing evidence; two reads |
+| BS14 | Missing consent; three reads |
+| BS15 | Consent association and amount mismatches, malformed fields, and requested/applicable quote disagreement; three reads |
+| BS16 | Required, denied, unresolved and absent approval; four reads |
+| BS17 | Malformed or wrongly scoped approval; four reads |
+| BS18 | Pricing, consent and approval dependency failures sanitized; respective two-, three- and four-read prefixes |
+| BS19 | Valid matching FAILED purchase; five reads and PURCHASE_NOT_VERIFIED |
+| BS20 | Valid matching UNKNOWN purchase; five reads, one purchase lookup, RECONCILIATION_REQUIRED |
+| BS21 | Missing or unavailable purchase evidence; five reads and RECONCILIATION_REQUIRED |
+| BS22 | Cross-tenant purchase rejected for every valid outcome; five reads |
+| BS23 | Independently mismatched learner, offer, quote and purchase ID; five reads |
+| BS24 | Successful status with incorrect amount or unsupported currency; five reads and invalid evidence |
+| BS25 | Malformed purchase evidence, including accessors; five reads, zero ordinary getter calls |
+| BS26 | Two repeated matching verifications, two complete five-read sequences, zero recorded payment/enrollment commands |
+| BS27 | Same purchase reference with changed amount or quote against current authoritative facts; success followed by rejection |
+| BS28 | Controlled asynchronous mutation of original request, actor, permission collection and adapter contexts; original canonical values retained and five distinct context objects |
+
+BS26 observes two complete read sequences and no recorded write commands. BS27 checks consistency against current facts for each invocation. Durable deduplication and historical conflict detection across coordinated authority changes still require independent evidence. BS28 establishes a local snapshot and copy invariant under controlled mutation. Database transactions, real permission revocation and arbitrary malicious adapters are beyond that fixture.
+
+### Controlled amendments
+
+1. **Amendment 01.** Five pre-existing ignored runtime artifacts triggered a preflight stop. Read-only inspection and separate fingerprinting permitted their preservation. Their execution, provenance and external behavior were outside the verified operation.
+2. **Amendment 02.** The generated specification included an extra hexadecimal character in the expected `harness/productionization.md` digest. The approved blob and working tree matched the corrected digest. The protected file stayed unchanged.
+3. **Amendment 03.** The generated prose counted seven purchase fields, while the TypeScript contract and canonical fixture required eight. The validator was reconciled to eight fields. An explicit `Record<string, unknown>` annotation fixed the BV08 inference diagnostic. The subsequent BS27 repair declared `let current: unknown = records.purchase;` to match the raw adapter boundary. Neither repair reduced coverage.
+
+Validate expected artifact formats before comparisons. Reconcile declared interfaces, inherited fields, runtime checks and canonical fixtures. Keep dependency responses unknown until validated and record genuine specification or compiler failures separately from intentional RED runs.
+
+### Security and operational limits
+
+- Real authentication and trusted actor issuance, actual eligibility policy, authoritative price storage, quote validity and reservations, consent authenticity and durable capture, and real approval workflows remain open.
+- Synthetic authorization tests establish application-level checks. Database tenant isolation requires database evidence. Narrow catches sanitize dependency failures. Read-shaped interfaces alone cannot exclude hidden side effects in arbitrary adapters.
+- Deadlines, cancellation and source-enforced response limits remain absent. A never-settling dependency can leave verification pending. Hostile Proxies, reflection traps and arbitrary malicious adapters lie outside the supported plain-data boundary.
+- Evidence can become stale before admission. Per-call consistency leaves persistent idempotency and exactly-once behavior unverified. Payment initiation, capture, refunds, provider reconciliation and enrollment execution remain future work.
+- Clean-checkout reproduction, CI, deployment, production capacity and outcomes, actual customer transactions, commercial savings, adoption, employer endorsement, second-application reuse and extraction equivalence are unverified. Independent human mastery remains unassessed.
+
+### Application-side costs
+
+Daniel's successful fixture validates one request and makes one authorization decision followed by five sequential authority reads. Six records have `3 + 5 + 5 + 6 + 7 + 8 = 34` fields (25 identifiers or references, three monetary fields, three currencies and three decisions or outcomes). Association checks total `3 + 2 + 7 + 4 + 7 = 23` for eligibility, pricing, consent, approval and purchase respectively. These are source-level counts.
+
+For permission count `P`, fixed record shapes, bounded identifier lengths and the fixed sequence, local application time is `O(P + 1)` and additional application memory is `O(1)` within supported bounds. Oversized malformed objects add own-key enumeration and temporary memory. Input, adapter-response, transport and network allocations are separate. Cumulative record construction does not measure peak live heap. Earlier objects can remain reachable, including the previous raw response during a subsequent await. Sequential dependency waits add. Local timings establish neither deployed latency nor safe throughput, capacity, sizing or cost. Workload and business-value exercises remain hypothetical.
+
+### Timing and preservation
+
+| Historical interval on December 13, 2026, Panama UTC−05:00 | Recorded duration |
+| --- | --- |
+| Initial blocked preflight | Unrecorded |
+| Amendment 01, 11:46:30–11:46:55 | 25 seconds |
+| Amendment 02, 11:48:24–11:50:19 | Approximately 115 seconds |
+| Amendment 03, 11:51:33.738564–11:55:18.066329 | 224.328 seconds |
+| Recorded nonoverlapping subtotal | Approximately 364 seconds, or 6 minutes 4 seconds |
+
+The last interval covers partial-state preflight, contract correction, implementation, tests, review and final preservation. Initial attachment reads, between-turn time and final handoff assembly were excluded. This is partial coding-agent execution time. Human engineering and learning time and productivity were not measured. [Flexible timing rule](../AGENTS.md#start-and-authorization)
+
+At the UE-004-A local checkpoint, the 25 tracked baseline files and five separately fingerprinted ignored runtime artifacts were preserved. The four new source/test files were regular, untracked files. The documentation-only reconciliation preserves those four source/test fingerprints and changes only README and this ledger.
+
+### Senior, Staff and FDE guided defense
+
+| Audience or challenge | Prepared reasoning |
+| --- | --- |
+| Technical interviewer | Explain how runtime descriptors validate unknown input and why a type assertion alone adds no evidence. |
+| Security engineer | Trace trusted identity and authorization before protected reads. Ask what database evidence would establish isolation. |
+| Senior engineer | Use scalar snapshots and distinct context copies to defend the supported asynchronous behavior. |
+| Staff engineer | Explain the gap between verified inputs and a persisted obligation with cross-system atomicity and recovery. |
+| Operations engineer | Seek authoritative evidence for unknown outcomes before considering a retry. |
+| Architect | Prefer deterministic modular coordination for the explicit rules. Justify service extraction with operational need and failure equivalence. |
+| FDE and customer discovery | Identify the workflow failure and scope the customer obligation before proposing AI. |
+| Executive | Describe the uncertainty reduced by local verification and the evidence still needed for operational and business outcomes. |
+| Changed-domain transfer | Reuse shared authorization, adapt validation and discover Retail pricing, stock, reservation and fulfillment policies independently. |
+
+These were guided simulations, including incidents, customer and executive conversations, hypothetical economics and Retail transfer. They exercised coding, security, mathematical, architectural, operational, business, linguistic and adaptive reasoning. Assessment of all 36 dimensions or all 20 capabilities was outside this work. Listen to the stakeholder's concern, agree on a shared objective, explain evidence and trade-offs and preserve decision autonomy. Guided explanation, coding-agent implementation and automated verification are recorded separately from independent performance.
+
+### Canonical criteria and remaining evidence
+
+All 42 canonical criteria remain **PLANNED** (14 business, 16 developer experience and 12 AWS productionization). Day 5 observations are partial contributions. [Acceptance criteria](acceptance-criteria.md)
+
+| Criterion | Bounded contribution |
+| --- | --- |
+| AC-03 | Application-level tenant and permission enforcement |
+| AC-04 | Deterministic rejection of malformed or unauthorized authority assertions, with model integration outstanding |
+| AC-05 | Business prerequisite verification |
+| AC-08 | Rejection of invalid purchase prerequisites before future durable admission |
+| A3-AC06 | Application and platform responsibility separation |
+| A3-AC08 | Observed intentional RED assertions and passing GREEN runs |
+| A3-AC13 | Synthetic authority ports, with real provider substitution unverified |
+
+AC-06 and AC-07 still require durable duplicate and conflict evidence. AC-09–AC-11 still require provider reconciliation and recovery evidence. `RECONCILIATION_REQUIRED` is a result of local verification. The durable `RECONCILING` state is part of future workflow design.
+
+### Next core checkpoint
+
+The next intended boundary is discovery and design for PostgreSQL-backed durable enrollment admission. It requires independent authorization and applicable business facts, atomic durable obligation creation, scoped idempotency, canonical payload conflict handling, domain uniqueness across distinct keys and acknowledgment only after durable persistence. Worker and provider execution, reconciliation and recovery remain separate verification obligations. Each new increment requires its own scope and authorization.
 
 ## Limits and community direction
 
-Integrated application behavior, cross-domain code reuse, the retail transfer experiment, extraction equivalence, CI, independent agent compatibility, LocalStack functionality, AWS deployment, production performance, and measured adoption remain unverified. The reference scenario uses simulated purchases and deterministic test adapters in its planned core path. Live payments and production GPU deployment are deferred.
+Integrated application behavior, cross-domain code reuse, the retail transfer experiment, extraction equivalence, CI, independent agent compatibility, LocalStack functionality, AWS deployment, production performance, and measured adoption remain unverified. The locally verified reference scenario uses simulated purchase evidence and deterministic test adapters. The integrated core path remains planned. Live payments and production GPU deployment are deferred.
 
-The intended direction is a public open-source prototype. The project is licensed under the Apache License 2.0. The Day 2 GitHub publication contained the documentation foundation. Day 3 engineering acceptance preceded administrative publication. The Day 3 Confluence archive follows a separate authorization and verification process. Future managed cloud, premium capabilities, services, integrations, support, training, and partnerships are prospective. [Collaboration and licensing](../README.md#collaboration-licensing-and-contact)
+The intended direction is a public open-source prototype. The project is licensed under the Apache License 2.0. The Day 2 GitHub publication contained the documentation foundation. Day 3 engineering acceptance preceded administrative publication. The accepted Day 3 and Day 4 consolidated Confluence archives carry their evidence caveats. Day 5 archive work follows a separate authorization and verification process. Future managed cloud, premium capabilities, services, integrations, support, training, and partnerships are prospective. [Collaboration and licensing](../README.md#collaboration-licensing-and-contact)
