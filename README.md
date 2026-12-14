@@ -2,7 +2,7 @@
 <p align="center"><strong>Build once. Adapt intelligently. Verify rigorously.</strong></p>
 <p align="center">Created by Carlos Arosemena</p>
 
-**Status · Engineering prototype** | **Academy · Recommendations and purchase prerequisites verified locally** | **License · Apache 2.0**
+**Status · Engineering prototype** | **Academy · Durable enrollment admission verified locally** | **License · Apache 2.0**
 
 Engineering teams repeatedly build identity, authorization, model integration, knowledge retrieval, durable execution, recovery, observability, and infrastructure for new AI applications. This reusable AI backend engineering prototype is designed to reduce that duplicated work and make trustworthy application development more repeatable.
 
@@ -17,7 +17,7 @@ The platform is intended for developers, engineering teams, and forward deployed
 
 ## Designed architecture
 
-Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. Day 4 locally verified authorized recommendations. In Day 5, Daniel selects AI Backend Foundations, and synthetic authorities provide formal eligibility, the applicable price, consent, approval and simulated purchase evidence. The verification service checks these facts before returning business prerequisites. Durable enrollment admission is the next intended boundary. Provider execution, reconciliation of uncertain effects, verified access and audit are planned downstream stages.
+Daniel is a synthetic Academy learner with a $300 budget, six weekly study hours, and declared Python skills. Day 4 locally verified authorized recommendations. In Day 5, Daniel selects AI Backend Foundations, and synthetic authorities provide formal eligibility, the applicable price, consent, approval and simulated purchase evidence. The verification service checks these facts before returning business prerequisites. Day 6 makes the enrollment obligation durable in PostgreSQL. Provider execution, reconciliation of uncertain provider effects, delivered course access and audit are downstream stages.
 
 ```mermaid
 flowchart TD
@@ -57,9 +57,9 @@ flowchart TD
 | Initial publication | Twelve tracked files comprising eleven engineering foundation files and the Apache-2.0 [LICENSE](LICENSE). |
 | Inherited verification | Predecessor repositories passed 66 top-level tests and two P1 subtests. Full-workflow integration tests and CI are planned. |
 | Design scope | 32 historical capability groups, 42 planned acceptance criteria, and eleven candidate applications. |
-| Delivery | Day 4 locally verified authorized enriched recommendations. Day 5 locally verified business prerequisites for a simulated purchase. Integrated execution, AWS deployment, benchmarks and adoption evidence are ahead. |
+| Delivery | Day 4 verified authorized recommendations, Day 5 verified synthetic purchase prerequisites, and Day 6 verified durable admission locally. Provider execution, AWS deployment, benchmarks and adoption evidence are ahead. |
 
-The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The next intended core boundary is discovery and design for durable enrollment admission, subject to separate authorization. The roadmap covers recovery, reproducible onboarding, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements. [Development roadmap](docs/PROGRESS.md)
+The intended stack is a TypeScript/NestJS modular monolith with PostgreSQL, Docker, and deterministic local adapters. The roadmap covers execution and recovery, bounded MCP and LangChain integration, a retail-advisor transfer experiment, and a separate catalog extraction exercise. Terraform and AWS are deployment targets, with services chosen against workload and recovery requirements. [Development roadmap](docs/PROGRESS.md)
 
 ## Current implementation checkpoint
 
@@ -71,11 +71,13 @@ The Day 4 local checkpoint passed 62 automated tests, comprising 22 existing reg
 
 The Day 5 operation validates three request selectors and reuses shared authorization with the Academy-owned `purchase:verify` permission. It checks five read-shaped authorities in order: eligibility, pricing, consent, approval and simulated purchase. Consent must match the requested quote, applicable price and currency. Matching evidence returns explicit verified prerequisites. An uncertain purchase returns a reconciliation-required decision. The tested reference behavior issues no payment or enrollment commands. [Purchase verification validator](src/applications/academy/purchases/purchase-verification.validation.ts), [Purchase verification service](src/applications/academy/purchases/purchase-verification.service.ts)
 
-The Day 5 local checkpoint passed **98 top-level tests**: 62 existing regressions, eight new validator tests and twenty-eight new service tests. Strict sixteen-file TypeScript verification passed with zero new dependencies. Real authentication, authoritative storage and database isolation, AI integration, durable admission, recovery, clean-checkout reproduction, CI and production readiness remain outstanding. GitHub publication follows the controlled release process. Confluence publication is a separately authorized verification step. [Day 5 evidence](docs/PROGRESS.md#day-5--academy-business-prerequisite-verification)
+The Day 5 local checkpoint passed **98 top-level tests**: 62 existing regressions, eight new validator tests and twenty-eight new service tests. Strict sixteen-file TypeScript verification passed with zero new dependencies. [Day 5 evidence](docs/PROGRESS.md#day-5--academy-business-prerequisite-verification)
+
+Day 6 verifies synthetic purchase facts and commits one `PENDING` enrollment obligation with its scoped idempotency record. The in-process HTTP adapter returns `202 Accepted` with a Location after commit or a confirmed committed replay. Tenant isolation uses application authorization and tenant-scoped SQL. Authority consistency depends on cooperating PostgreSQL writers. Course access delivery and crash or failover durability remain unverified. The final local review passed all **98 regression tests**, **17 PostgreSQL integration tests** and strict TypeScript verification. [Day 6 evidence and isolated verification](docs/PROGRESS.md#ue-d6-gh-001-a--final-local-verification)
 
 ## Explore the foundation
 
-Read the [architecture](docs/architecture.md), [capability register](docs/capability-register.md), and [acceptance criteria](docs/acceptance-criteria.md) to trace the Academy workflow from customer requirements to planned tests. Today, onboarding is a documentation walkthrough. The future runnable setup starts with Docker, PostgreSQL, and deterministic adapters, with optional LocalStack subject to compatibility, licensing, and entitlement checks.
+Read the [architecture](docs/architecture.md), [capability register](docs/capability-register.md), and [acceptance criteria](docs/acceptance-criteria.md) to trace the Academy workflow from customer requirements to planned tests. The local review instructions describe how to run the PostgreSQL verification with Docker and synthetic fixtures. [Isolated verification](docs/PROGRESS.md#reproduce-the-isolated-postgresql-verification)
 
 - **Guided learning** uses the [engineering instructions](AGENTS.md) to work through a customer obligation and its verification.
 - **Accelerator mode** begins with [project intake](harness/project-intake.md), the [engineering preflight](harness/preflight.md), the [Claude Code entry point](CLAUDE.md), and the [AWS preflight](harness/productionization.md).
